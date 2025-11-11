@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="panel">
+    <h2>旅ルートセレクター</h2>
+
+    <section>
+      <h3>日程</h3>
+      <label><input type="radio" name="days" value="1"> 日帰り（1エリア選択）</label><br>
+      <label><input type="radio" name="days" value="2"> 一泊二日（1〜2エリア選択）</label><br>
+      <label><input type="radio" name="days" value="3"> 二泊三日（2〜3エリア選択）</label>
+    </section>
+
+    <section>
+      <h3>エリア</h3>
+      <label><input type="checkbox" name="area" value="west"> 西部</label><br>
+      <label><input type="checkbox" name="area" value="central"> 中部</label><br>
+      <label><input type="checkbox" name="area" value="east"> 東部</label><br>
+      <label><input type="checkbox" name="area" value="north"> 北部</label>
+    </section>
+
+    <section>
+      <h3>カテゴリ</h3>
+      <label><input type="radio" name="category" value="view"> 絶景</label><br>
+      <label><input type="radio" name="category" value="culture"> 歴史文化</label><br>
+      <label><input type="radio" name="category" value="relax"> のんびり・温泉</label>
+    </section>
+
+    <button id="confirm">ルートを表示</button>
+  </div>
+</body>
+</html>
